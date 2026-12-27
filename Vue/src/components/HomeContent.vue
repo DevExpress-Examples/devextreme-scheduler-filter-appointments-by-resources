@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { DxScheduler, DxResource } from 'devextreme-vue/scheduler';
 import { DxTagBox, type DxTagBoxTypes } from 'devextreme-vue/tag-box';
 import { data, assignees as allAssignees, places, type ResourceItem } from '../data';
