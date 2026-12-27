@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import Scheduler, { Resource, type SchedulerTypes } from 'devextreme-react/scheduler';
 import TagBox, { type TagBoxTypes } from 'devextreme-react/tag-box';
 import {
