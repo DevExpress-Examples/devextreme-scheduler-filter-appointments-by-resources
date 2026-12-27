@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { type DxSchedulerTypes } from 'devextreme-angular/ui/scheduler';
+import type { DxSchedulerTypes } from 'devextreme-angular/ui/scheduler';
 
 export interface Resource {
   text: string;
