@@ -20,18 +20,18 @@
     [endDayHour]="19"
     [groups]="groups"
   >
-    <dxi-resource
+    <dxi-scheduler-resource
       fieldExpr="assigneeId"
       label="Assignee"
       [dataSource]="assignees()"
     >
-    </dxi-resource>
-    <dxi-resource
+    </dxi-scheduler-resource>
+    <dxi-scheduler-resource
       fieldExpr="placeId"
       label="Place"
       [dataSource]="places"
       [useColorAsDefault]="true"
     >
-    </dxi-resource>
+    </dxi-scheduler-resource>
   </dx-scheduler>
 </div>
